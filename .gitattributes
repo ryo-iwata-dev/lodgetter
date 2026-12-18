@@ -1,0 +1,6 @@
+# Default line ending policy
+* text=auto eol=lf
+
+# Windows batch scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
