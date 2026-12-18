@@ -1,6 +1,6 @@
 # 非機能要件書
 
-[システム概要書](../system-overview.md)と[機能要件書](functional-requirements.md)に基づき、公開デモの品質と運用に関する要件を整理する。
+[システム概要書](../system-overview.md)と[機能要件書](functional-requirements.md)に基づき、公開デモの品質と運用に関する要件を整理する。\
 確認観点は実装後の検証に使用し、未確定の目標値は別表で管理する。
 
 ## 品質要件と確認観点
