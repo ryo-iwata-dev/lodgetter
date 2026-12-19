@@ -82,3 +82,4 @@ Lodgetterは、宿泊施設を意味する「Lodge」と、取得するものを
 - [非機能要件書](docs/requirements/non-functional-requirements.md)
 - [開発ロードマップ](docs/roadmap.md)
 - [データベース設計書](docs/database/README.md)（[DB設計方針](docs/database/design-policy.md)・[ER図](docs/database/er-diagram.md)・[テーブル一覧](docs/database/table-list.md)）
+- [GitHub運用](docs/github/README.md)
